@@ -63,14 +63,15 @@
     - setup
     - zsh
 
-- name: Install fzf
-  become: yes
-  apt:
-    name:
-      - fzf
-  tags:
-    - setup
-    - zsh
+# Install fzf thru nix (~/.config/home-manager/users/$USER.nix)
+# - name: Install fzf
+#   become: yes
+#   apt:
+#     name:
+#       - fzf
+#   tags:
+#     - setup
+#     - zsh
 
 # Trigger zap to clone the plugins listed in .zshrc by sourcing it once.
 # `zsh -i` is required because `plug` only runs when .zshrc is sourced (a plain
